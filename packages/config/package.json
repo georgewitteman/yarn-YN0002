@@ -1,0 +1,15 @@
+{
+  "name": "@repro/config",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "zod-validation-error": "^3.4.0"
+  },
+  "peerDependencies": {
+    "zod": "^3.20.0"
+  },
+  "devDependencies": {
+    "zod": "^3.20.0"
+  }
+}

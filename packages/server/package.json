@@ -1,0 +1,10 @@
+{
+  "name": "@repro/server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "@repro/config": "workspace:^",
+    "zod": "^3.22.0"
+  }
+}

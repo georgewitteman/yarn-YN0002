@@ -1,0 +1,8 @@
+{
+  "name": "yarn-peer-dep-repro",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "packageManager": "yarn@4.12.0"
+}
